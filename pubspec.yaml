@@ -2,7 +2,7 @@
 name: chess_master_ai
 description: Chess Master AI - Play chess against a powerful AI engine.
 publish_to: 'none'
-version: 1.0.19+22
+version: 1.0.20+23
 
 environment:
   sdk: '>=3.0.0 <4.0.0'

@@ -13,6 +13,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_cube/flutter_cube.dart' as cube;
 import 'chess_3d.dart' as c3d;
+import 'senal_edad.dart';
 
 const String revenueCatApiKey = 'goog_EIqZElBewdCEdpveIGnGJFaTUQm';
 
@@ -21,6 +22,7 @@ void main() async {
   await Purchases.setLogLevel(LogLevel.debug);
   await Purchases.configure(PurchasesConfiguration(revenueCatApiKey));
   runApp(const ChessMasterApp());
+  WidgetsBinding.instance.addPostFrameCallback((_) => SenalEdad.comprobar());
 }
 
 class ChessMasterApp extends StatelessWidget {
